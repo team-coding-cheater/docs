@@ -3,9 +3,7 @@
   "private": true,
   "scripts": {
     "dev": "next",
-    "build": "next build",
-    "postbuild": "pagefind --site .next/server/app --output-path public/_pagefind",
-    "start": "next start"
+    "build": "next build && pagefind --site out --output-path out/_pagefind"
   },
   "dependencies": {
     "next": "^16.5.0",
