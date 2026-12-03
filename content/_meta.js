@@ -1,0 +1,7 @@
+export default {
+  index: '홈',
+  rules: '팀 규칙',
+  plan: '기획서',
+  api: 'API 명세',
+  schema: '데이터 스키마'
+}
