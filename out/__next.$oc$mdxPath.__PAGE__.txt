@@ -1,0 +1,30 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/42vylvamcrbfs.js"
+4:"/_next/static/chunks/1nugf-udfwgsp.js"
+5:"/_next/static/chunks/06b1nht65vfut.js"
+6:"/_next/static/chunks/0mzuyeedycnip.js"
+7:I[39756,["$3","$4","$5","$6"],"default"]
+8:I[37457,["$3","$4","$5","$6"],"default"]
+d:I[55169,["$3","$4","$5","$6"],"TOCProvider"]
+e:I[769,["$3","$4","$5","$6"],"Sidebar"]
+f:I[47486,["$3","$4","$5","$6"],"ClientWrapper"]
+10:I[63894,["$3","$4","$5","$6"],"HeadingAnchor"]
+11:I[97367,["$3","$4","$5","$6"],"OutletBoundary"]
+12:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[97367,["$3","$4","$5","$6"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$3","$4","$5","$6"],"$17"]
+a:X
+a:C
+b:X
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"x:mx-auto x:flex x:max-w-(--nextra-content-width)","children":["$","$Ld",null,{"value":[{"value":"문서 고치는 법","id":"문서-고치는-법","depth":2}],"children":[["$","$Le",null,{}],["$","$Lf",null,{"metadata":{"title":"팀 문서","filePath":"content/index.md","timestamp":1796265297000},"sourceCode":"# 팀 문서\n\n우리 팀이 같이 보는 문서 모음이다. 왼쪽 메뉴에서 문서를 고른다.\n\n## 문서 고치는 법\n\n1. 페이지 오른쪽의 **이 페이지 수정하기**를 누른다. GitHub 편집 화면이 열린다.\n2. 고친 뒤 **Commit changes** → **Propose changes**로 PR을 만든다. `main`에 바로 올릴 수 없어서 새 브랜치가 자동으로 생긴다.\n3. 작성자 말고 2명이 PR에 👍를 누르면 머지한다. 머지하고 1~2분 뒤 이 사이트에 반영된다.\n\n새 문서는 `content/` 폴더에 `.md` 파일을 추가하고, 메뉴 이름과 순서는 `content/_meta.js`에서 정한다.","children":[["$","div",null,{"id":"nextra-skip-nav"}],["$","main",null,{"data-pagefind-body":true,"children":[["$","h1",null,{"className":"x:tracking-tight x:text-slate-900 x:dark:text-slate-100 x:font-bold x:mt-2 x:text-4xl","children":["팀 문서","$undefined"]}],"\n",["$","p",null,{"className":"x:not-first:mt-[1.25em] x:leading-7","children":"우리 팀이 같이 보는 문서 모음이다. 왼쪽 메뉴에서 문서를 고른다."}],"\n",["$","h2",null,{"id":"문서-고치는-법","className":"x:tracking-tight x:text-slate-900 x:dark:text-slate-100 x:font-semibold x:target:animate-[fade-in_1.5s] x:mt-10 x:border-b x:pb-1 x:text-3xl nextra-border","children":["문서 고치는 법",["$","$L10",null,{"id":"문서-고치는-법"}]]}],"\n",["$","ol",null,{"className":"x:[:is(ol,ul)_&]:my-[.75em] x:not-first:mt-[1.25em] x:list-decimal x:ms-6","children":["\n",["$","li",null,{"className":"x:my-[.5em]","children":["페이지 오른쪽의 ",["$","strong",null,{"children":"이 페이지 수정하기"}],"를 누른다. GitHub 편집 화면이 열린다."]}],"\n",["$","li",null,{"className":"x:my-[.5em]","children":["고친 뒤 ",["$","strong",null,{"children":"Commit changes"}]," → ",["$","strong",null,{"children":"Propose changes"}],"로 PR을 만든다. ",["$","code",null,{"className":"nextra-code","dir":"ltr","children":"main"}],"에 바로 올릴 수 없어서 새 브랜치가 자동으로 생긴다."]}],"\n",["$","li",null,{"className":"x:my-[.5em]","children":"작성자 말고 2명이 PR에 👍를 누르면 머지한다. 머지하고 1~2분 뒤 이 사이트에 반영된다."}],"\n"]}],"\n",["$","p",null,{"className":"x:not-first:mt-[1.25em] x:leading-7","children":["새 문서는 ",["$","code",null,{"className":"nextra-code","dir":"ltr","children":"content/"}]," 폴더에 ",["$","code",null,{"className":"nextra-code","dir":"ltr","children":".md"}]," 파일을 추가하고, 메뉴 이름과 순서는 ",["$","code",null,{"className":"nextra-code","dir":"ltr","children":"content/_meta.js"}],"에서 정한다."]}]]}]]}]]}]}],null,["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$b"}}]]
+1:[["children",{"s":{"n":"mdxPath","t":"oc","k":"","s":[]},"h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@9","v":"$a","s":"$b"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"팀 문서 – 팀 문서"}]]}]}],null]}],null]}],"p":"$@19","v":null,"s":"$b"}},"u":"$@1a","b":"SK9Fu5M6-klChE4ckvgks"}
+13:null
+1a:true
+b:300
+b:C
+9:"$undefined"
+19:"$undefined"
+14:"$undefined"
