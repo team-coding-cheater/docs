@@ -3,5 +3,6 @@ export default {
   rules: '팀 규칙',
   plan: '기획서',
   api: 'API 명세',
-  schema: '데이터 스키마'
+  schema: '데이터 스키마',
+  meetings: '회의록'
 }
