@@ -14,11 +14,7 @@
 
 ## 자세한 규칙
 
-- [회의](/rules/meeting)
-- [소통](/rules/communication)
+- [회의와 소통](/rules/meeting)
 - [작업 흐름](/rules/workflow)
 - [버전 관리](/rules/versioning)
-- [코딩 에이전트](/rules/agent)
-- [비밀 정보](/rules/secrets)
-- [마감과 완료](/rules/done)
-- [규칙 바꾸기](/rules/changing-rules)
+- [그 밖의 규칙](/rules/etc)
