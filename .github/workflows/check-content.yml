@@ -1,0 +1,62 @@
+name: 룰북·스테이지 검사
+
+# tools/README.md의 세 검사를 PR마다 자동으로 돌린다.
+on:
+  pull_request:
+    branches: [develop, main]
+    paths:
+      - "rulebook/**"
+      - "stage-*/**"
+      - "engine-spec/**"
+      - "tools/**"
+      - ".github/workflows/check-content.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-content-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: 룰북·시험 세트·스테이지
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: PyYAML 설치
+        run: pip install pyyaml
+
+      - name: 1. 룰북 검사
+        if: ${{ !cancelled() }}
+        run: python tools/check_rulebook.py rulebook engine-spec
+
+      - name: 2. 시험 세트 검사
+        if: ${{ !cancelled() }}
+        run: python tools/check_cases.py rulebook tools/input_cases.yaml engine-spec/09-input-test-cases.md
+
+      - name: 문서 09가 최신인지 확인
+        if: ${{ !cancelled() }}
+        run: |
+          if ! git diff --exit-code -- engine-spec/09-input-test-cases.md; then
+            echo "::error file=engine-spec/09-input-test-cases.md::문서 09가 input_cases.yaml과 다릅니다. 로컬에서 2번 명령을 돌리고 바뀐 문서 09를 같이 커밋하세요."
+            exit 1
+          fi
+
+      - name: 3. 스테이지 검사
+        if: ${{ !cancelled() }}
+        run: |
+          shopt -s nullglob
+          stages=(stage-*/)
+          if [ ${#stages[@]} -eq 0 ]; then
+            echo "::error::stage- 로 시작하는 폴더가 없습니다."
+            exit 1
+          fi
+          echo "검사할 스테이지: ${stages[*]}"
+          python tools/check_stage.py rulebook tools/input_cases.yaml "${stages[@]%/}"

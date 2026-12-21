@@ -16,7 +16,7 @@ export default async function RootLayout({ children }) {
           navbar={<Navbar logo={<b>팀 문서</b>} />}
           footer={<Footer>팀 문서</Footer>}
           pageMap={await getPageMap()}
-          docsRepositoryBase="https://github.com/team-coding-cheater/docs/edit/main"
+          docsRepositoryBase="https://github.com/team-coding-cheater/docs/edit/develop"
           editLink="이 페이지 수정하기"
           feedback={{ content: null }}
           toc={{ title: '목차', backToTop: '맨 위로' }}
